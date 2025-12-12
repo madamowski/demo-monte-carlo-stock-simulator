@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "content": "Set up Python environment and install dependencies (yfinance, numpy, pandas, streamlit, matplotlib)",
+    "status": "completed"
+  },
+  {
+    "id": "2",
+    "content": "Create main Streamlit app with S&P 500 ticker selection",
+    "status": "completed"
+  },
+  {
+    "id": "3",
+    "content": "Implement data download and log-returns calculation",
+    "status": "completed"
+  },
+  {
+    "id": "4",
+    "content": "Implement Monte Carlo simulation engine",
+    "status": "completed"
+  },
+  {
+    "id": "5",
+    "content": "Add visualization components (paths, histogram, metrics)",
+    "status": "completed"
+  },
+  {
+    "id": "6",
+    "content": "Create startup script and test application",
+    "status": "completed"
+  }
+]
